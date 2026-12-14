@@ -1,0 +1,15 @@
+Propietario de oportunidad,Nombre de la cuenta,Opportunity ID,Nombre de la oportunidad,Service Term (months),Etapa,Data Center,Colocation Type,Total Power (kW),EMV (convertido),FCV (convertido),Fecha de creación,Quote Presented Date,Product Support
+Ana Ruiz,Northwind Networks,OPP-10230,Rack 4 kW expansion,60,Negotiation,MADRID-DC-MAD01,Rack,4,6264,375840,12/10/2026,,Sample Team
+Ana Ruiz,Adventure Works,OPP-10231,Private Suite 20 kW expansion,24,Proposal,MADRID-DC-MAD01,Private Suite,20,18760,450240,8/6/2026,18/11/2026,Sample Team
+Ana Ruiz,Tailspin Data,OPP-10232,Rack 2 kW expansion,12,Negotiation,LIMA-EDGE-Centro,Rack,2,2256,27072,2/7/2026,2/11/2026,Sample Team
+Bruno Costa,Tailspin Data,OPP-10233,Cage 4 kW expansion,36,Qualification,MIAMI-DC-MIA02,Cage,4,5316,191376,18/11/2026,,Sample Team
+Ana Ruiz,Tailspin Data,OPP-10234,Cage 2 kW expansion,24,Negotiation,MADRID-DC-MAD01,Cage,2,2562,61488,19/6/2026,20/11/2026,Sample Team
+David Moreno,Tailspin Data,OPP-10235,Cage 12 kW expansion,60,Proposal,MIAMI-DC-MIA02,Cage,12,14652,879120,10/7/2026,26/11/2026,Sample Team
+Clara Vidal,Tailspin Data,OPP-10236,Cage 40 kW expansion,24,Proposal,MIAMI-DC-MIA02,Cage,40,39320,943680,24/9/2026,,Sample Team
+David Moreno,Contoso Cloud,OPP-10237,Rack 20 kW expansion,12,Proposal,SAO PAULO-DC-SPO01,Rack,20,20400,244800,16/9/2026,2/11/2026,Sample Team
+Clara Vidal,Tailspin Data,OPP-10238,Private Suite 20 kW expansion,36,Proposal,LIMA-EDGE-Centro,Private Suite,20,24960,898560,3/6/2026,9/11/2026,Sample Team
+Clara Vidal,Litware Hosting,OPP-10239,Rack 40 kW expansion,12,Negotiation,LIMA-EDGE-Centro,Rack,40,38480,461760,10/11/2026,,Sample Team
+David Moreno,Fabrikam Media,OPP-10240,Rack 40 kW expansion,36,Qualification,MADRID-DC-MAD01,Rack,40,36920,1329120,16/6/2026,7/11/2026,Sample Team
+David Moreno,Adventure Works,OPP-10241,Rack 4 kW expansion,24,Qualification,SAO PAULO-DC-SPO01,Rack,4,5228,125472,15/9/2026,18/11/2026,Sample Team
+Clara Vidal,Litware Hosting,OPP-10242,Rack 4 kW expansion,60,Proposal,MIAMI-DC-MIA02,Rack,4,5852,351120,22/9/2026,,Sample Team
+Bruno Costa,Contoso Cloud,OPP-10243,Cage 4 kW expansion,12,Negotiation,SAO PAULO-DC-SPO01,Cage,4,4320,51840,1/9/2026,27/11/2026,Sample Team
